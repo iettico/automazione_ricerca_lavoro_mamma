@@ -1,0 +1,84 @@
+{
+  "positive_keywords": [
+    "camerier*", "personale di sala", "aiuto sala", "addett* di sala", "addett* sala", "commis di sala", "chef de rang",
+    "addett* ai piani", "governant*", "domestic*", "collaboratric* domestic*", "colf",
+    "economia domestica", "tuttofare", "pulizi*", "lavander*", "stiro", "stiratric*", "guardarobier*",
+    "lavapiatti", "casserolier*", "plonge*", "aiuto cucina", "aiuto cuoc*", "aiutante di cucina", "ausiliari* di cucina",
+    "addett* alla cucina", "addett* cucina", "mensa", "addett* office", "personale d'office",
+    "barist*", "barmaid", "addett* al bar", "banconier*", "addett* al banco", "colazion*", "buffet", "self service",
+    "badante", "operaia", "addett* alla produzione", "addett* al confezionamento", "confezionatric*",
+    "aiuto vendita", "commess*", "addett* alla vendita", "addett* vendita",
+    "Zimmermädchen", "Zimmerfrau", "Roomattendant", "Reinigung*", "Hauswirtschaft*", "Küchenhilfe", "Küchenmitarbeiter*",
+    "Casserolier", "Abwäscher*", "Serviceangestellte*", "Servicemitarbeiter*", "Kellner*", "Buffetmitarbeiter*",
+    "housekeep*", "room attendant", "chambermaid", "cleaner", "dishwasher", "kitchen help*", "kitchen assistant",
+    "waiter", "waitress",
+    "ausiliari* di servizio", "ausiliari* di pulizia", "commis de rang", "commis di cucina", "addett* alle vendite", "blanchisserie", "femme de chambre", "femme de ménage"
+  ],
+  "negative_keywords": [
+    "apprendist*", "apprendistato", "tirocini*", "stage", "stagiair*", "praticant*", "Lehrstelle", "Lernende*",
+    "Praktik*", "intern", "internship",
+    "responsabile", "capo", "caposquadra", "direttore", "direttrice", "manager", "supervisor", "Leiter*", "Leitung",
+    "head of", "sous chef", "chef de cuisine", "chef de partie", "Küchenchef*",
+    "edile", "elettrotecnic*", "meccanic*"
+  ],
+  "description_negative_keywords": [],
+  "description_keywords": [
+    "lavapiatti", "casseroliere", "cameriera ai piani", "aiuto cucina", "addett* alle pulizie",
+    "collaboratric* domestic*", "economia domestica"
+  ],
+  "digest_interval_minutes": 55,
+  "min_workload": 80,
+
+  "ticino_places": [
+    "Ticino", "Tessin", "Sopraceneri", "Sottoceneri", "Mendrisiotto", "Luganese", "Locarnese", "Bellinzonese", "Leventina", "Blenio", "Vallemaggia", "Verzasca", "Malcantone", "Gambarogno",
+    "Lugano", "Paradiso", "Massagno", "Pregassona", "Viganello", "Breganzona", "Cadro", "Canobbio", "Porza", "Savosa", "Vezia", "Comano", "Cureglia", "Manno", "Gravesano", "Bedano", "Lamone", "Cadempino", "Torricella", "Taverne", "Mezzovico", "Rivera", "Monteceneri", "Agno", "Bioggio", "Muzzano", "Sorengo", "Collina d'Oro", "Gentilino", "Montagnola", "Barbengo", "Grancia", "Noranco", "Pazzallo", "Melide", "Morcote", "Bissone", "Maroggia", "Melano", "Caslano", "Magliaso", "Ponte Tresa", "Pura", "Neggio", "Vernate", "Cademario", "Origlio", "Capriasca", "Tesserete", "Sonvico", "Davesco", "Gandria", "Castagnola", "Carona",
+    "Mendrisio", "Chiasso", "Balerna", "Coldrerio", "Stabio", "Ligornetto", "Genestrerio", "Novazzano", "Vacallo", "Morbio", "Castel San Pietro", "Riva San Vitale", "Capolago", "Arzo", "Rancate", "Breggia", "Brusino",
+    "Locarno", "Ascona", "Losone", "Muralto", "Minusio", "Orselina", "Brione", "Tenero", "Gordola", "Cugnasco", "Gerra", "Lavertezzo", "Riazzino", "Quartino", "Magadino", "Vira", "Brissago", "Ronco", "Tegna", "Verscio", "Cavigliano", "Centovalli", "Intragna", "Avegno", "Maggia", "Cevio",
+    "Bellinzona", "Giubiasco", "Camorino", "Sementina", "Monte Carasso", "Arbedo", "Castione", "Claro", "Gorduno", "Gudo", "Pianezzo", "Sant'Antonino", "Cadenazzo", "Lumino", "Biasca", "Pollegio", "Bodio", "Giornico", "Faido", "Airolo", "Quinto", "Ambrì", "Acquarossa", "Olivone", "Serravalle", "Novaggio", "Lodrino", "Cevio", "Sorengo", "Cadempino", "Vacallo", "Savosa"
+  ],
+  "outside_places": [
+    "Grigioni", "Grono", "Roveredo", "San Vittore", "Mesocco", "Poschiavo", "St. Moritz", "Sankt Moritz", "Davos", "Coira", "Chur",
+    "Zurigo", "Zürich", "Berna", "Basilea", "Lucerna", "Ginevra", "Losanna", "Friburgo", "San Gallo", "Vallese", "Zermatt", "Andermatt",
+    "Italia", "Como", "Varese", "Milano"
+  ],
+
+  "use_ai_filter": false,
+  "ai_model": "claude-haiku-5-5",
+  "candidate_profile": "Persona residente in Ticino che parla italiano e spagnolo. Cerca almeno all'80% lavori in hotel, pulizie, cucina, sala, bar, lavanderia e simili.",
+
+  "notify_existing_on_first_run": true,
+  "delay_seconds": [2, 5],
+  "max_detail_fetches_per_site": 25,
+  "max_notifications_per_run": 15,
+  "health_alert_after_failures": 8,
+
+  "sites": [
+    {"name": "Job-Room (URC)", "parser": "jobroom", "url": "https://www.job-room.ch/", "enabled": true, "min_interval_minutes": 45},
+    {"name": "jobs.ch", "parser": "jobsch", "url": "https://www.jobs.ch/de/stellenangebote/", "enabled": true, "allow_empty": true, "min_interval_minutes": 45,
+     "terms": ["cameriera", "lavapiatti", "pulizie", "aiuto cucina", "cucina", "hotel", "governante", "lavanderia", "barista", "domestica", "Zimmermädchen", "housekeeping"]},
+    {"name": "TuttoJob", "parser": "tuttojob", "url": "https://www.tuttojob.ch/", "enabled": true, "allow_empty": true, "min_interval_minutes": 45, "default_location": "Ticino",
+     "terms": ["cameriera", "cameriere", "lavapiatti", "pulizie", "cucina", "hotel", "domestica", "lavanderia", "barista", "operaia", "vendita"]},
+    {"name": "Carriera.ch", "parser": "carriera", "url": "https://www.carriera.ch/offerte/annunci-offerte-lavoro_0_0_0.html", "pages": 3, "enabled": true, "allow_empty": true, "min_interval_minutes": 45},
+
+    {"name": "CdT Lavoro", "parser": "cdt", "url": "https://lavoro.cdt.ch/", "pages": 2, "enabled": true, "allow_empty": true, "min_interval_minutes": 45},
+    {"name": "JobCourier", "parser": "jobcourier", "url": "https://www.jobcourier.ch/offerte", "enabled": true, "allow_empty": true, "min_interval_minutes": 45},
+    {"name": "Concorsi Cantone Ticino", "parser": "concorsi", "url": "https://www.concorsi.ti.ch/", "feed": "https://www.concorsi.ti.ch/rss_generator-rss0.php?unit=act&lang=it", "enabled": true, "allow_empty": true, "min_interval_minutes": 45},
+    {"name": "EOC (ospedali)", "parser": "eoc", "url": "https://recruitingapp-2761.umantis.com/Jobs/4?CompanyID=67|65|63|61|59|57|55|42|40|38|36|34|32|30|28|26|24|22|1&DesignID=10003&lang=ita&Reset=G&Search=Cerca", "enabled": true, "allow_empty": true, "min_interval_minutes": 45},
+    {"name": "Randstad", "parser": "randstad", "url": "https://www.randstad.ch/it/lavoro/re-ticino/", "pages": 4, "enabled": true, "allow_empty": true, "min_interval_minutes": 45},
+    {"name": "Manpower", "parser": "manpower", "url": "https://www.manpower.ch/it/trova-lavoro/citta/", "cities": ["lugano", "bellinzona"], "enabled": true, "allow_empty": true, "min_interval_minutes": 45},
+
+    {"name": "Indeed", "parser": "blocked", "url": "https://ch.indeed.com/", "enabled": false,
+     "note": "Non letto in automatico per scelta (le condizioni del sito lo limitano). Crea un avviso email sul sito."},
+    {"name": "tutti.ch", "parser": "blocked", "url": "https://www.tutti.ch/", "enabled": false,
+     "note": "Risponde 403 con una verifica di sicurezza. Usa gli avvisi del sito."},
+    {"name": "anibis.ch", "parser": "blocked", "url": "https://www.anibis.ch/", "enabled": false,
+     "note": "Risponde 403 con una verifica di sicurezza. Usa gli avvisi del sito."},
+    {"name": "Hotelcareer / hoteljob.ch", "parser": "blocked", "url": "https://www.hotelcareer.ch/", "enabled": false,
+     "note": "Verifica anti-bot. Usa gli avvisi email del sito."},
+    {"name": "Gastrojob", "parser": "blocked", "url": "https://www.gastrojob.ch/stellen", "enabled": false,
+     "note": "Gli annunci si vedono solo con JavaScript: non ancora supportato."},
+    {"name": "Jooble", "parser": "blocked", "url": "https://ch.jooble.org/lavoro-svizzera/Canton-Ticino", "enabled": false, "note": "Verifica anti-bot (403)."},
+    {"name": "LinkedIn", "parser": "blocked", "url": "https://www.linkedin.com/jobs/", "enabled": false, "note": "Le condizioni del sito vietano la lettura automatica. Crea un avviso nell'app."},
+    {"name": "Glassdoor", "parser": "blocked", "url": "https://www.glassdoor.ch/", "enabled": false, "note": "Non letto in automatico. Usa gli avvisi del sito."}
+  ]
+}

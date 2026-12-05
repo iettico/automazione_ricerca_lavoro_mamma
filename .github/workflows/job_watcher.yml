@@ -1,0 +1,51 @@
+name: Job Watcher
+
+on:
+  schedule:
+    - cron: "20 * * * *"   # every hour; for more punctual checks see the README (cron-job.org)
+  workflow_dispatch:
+    inputs:
+      test_telegram:
+        description: "Invia solo un messaggio di prova"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: job-watcher
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+
+      - run: pip install -r requirements.txt
+
+      - name: Run watcher
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python main.py ${{ inputs.test_telegram && '--test-telegram' || '' }}
+
+      - name: Commit seen_jobs.json and scartati.csv
+        if: always()
+        run: |
+          git add seen_jobs.json scartati.csv
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update seen jobs [skip ci]"
+          git pull --rebase
+          git push
