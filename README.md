@@ -94,8 +94,9 @@ Repository → **Settings → Secrets and variables → Actions → New reposito
 Se il salvataggio fallisce con errore 403: **Settings → Actions → General → Workflow permissions →
 Read and write permissions**.
 
-Il controllo parte ogni ora (cron di GitHub, non sempre puntuale). Per averlo preciso puoi usare cron-job.org
-come nell'altro progetto.
+I controlli ogni 15 minuti partono da cron-job.org (richiede un token GitHub: alla scadenza va rinnovato).
+Il cron di GitHub, non puntuale, resta come riserva ogni ora. Job-Room, jobs.ch e TuttoJob, che richiedono
+più richieste, vengono letti ogni 30 minuti circa; le altre fonti a ogni controllo.
 
 ## Personalizzazione (`config.json`)
 
