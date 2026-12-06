@@ -277,6 +277,7 @@
 "3ad4c20d-d9df-4eb8-b0b5-77fc82d9315c": "2026-12-05",
 "3ba607bb-e37e-46dc-aa12-a302591a6e41": "2026-12-05",
 "3c331fac-48e9-4058-ad54-c4e00185c82a": "2026-12-05",
+"3c69c4a5-5595-4f1e-b922-c52d83675b9a": "2026-12-06",
 "3dbc5d99-938b-4b6b-b0a7-d6b225c0caf9": "2026-12-05",
 "3e9ab157-7e3c-40b4-b27d-95ca0e7e480d": "2026-12-05",
 "3eabacab-7cf9-47b8-9873-69e8d963bcce": "2026-12-05",
@@ -380,6 +381,7 @@
 "637e7fff-9d31-4fad-84f5-e53a6fcab625": "2026-12-05",
 "639fb66b-cc83-4fe5-a52e-61cf28307c31": "2026-12-05",
 "652a5aa6-c803-4e1a-aa02-246a9048a54a": "2026-12-05",
+"658af634-c293-4ddf-8e5c-8e635a80321a": "2026-12-06",
 "65a80e8c-a4f4-4f7e-8ee1-067566e88353": "2026-12-05",
 "65abcab9-c3c4-4de3-bd88-cb640c161508": "2026-12-05",
 "65c4cd4a-c8c2-41d5-8bef-239912734f11": "2026-12-05",
@@ -554,6 +556,7 @@
 "a5ed5d82-ac49-47b7-8535-18878b6e585a": "2026-12-05",
 "a689b7dc-19f6-4d39-a114-595cefa5d475": "2026-12-05",
 "a6ff2a39-2e33-46ce-9522-c7602a8e7c63": "2026-12-05",
+"a70495fe-4b0a-43e2-bae3-07b209a39619": "2026-12-06",
 "a7740ecf-f8c5-4cf8-bfec-7e05f8c4fd59": "2026-12-05",
 "a7e249c3-e9c9-42f4-bb62-c4cb82363da5": "2026-12-05",
 "a9df6562-87aa-4943-9aac-cd596f3c1483": "2026-12-05",
@@ -610,6 +613,7 @@
 "beb52975-71b3-4a4e-aea0-883a1d7a337d": "2026-12-05",
 "beeb58ab-7d50-4c57-b954-452ef4f4d821": "2026-12-05",
 "bf0f99d5-61ae-4cab-a348-30321c76212a": "2026-12-05",
+"bfbd4125-f8bd-4fdf-bd48-d2840b497787": "2026-12-06",
 "bfd34c24-3e54-44ac-8516-828b01403e08": "2026-12-05",
 "c04c5adf-d857-4c60-8d22-8d6e69be30e2": "2026-12-05",
 "c06102a9-390d-4b8d-82c7-1b7aca29d8fd": "2026-12-05",
@@ -766,6 +770,7 @@
 "f8c05799-b8bf-45f7-9089-f8564404cdfd": "2026-12-05",
 "f963a5ca-075e-436e-9344-55004387d11f": "2026-12-05",
 "f9ae4e23-65d5-4c86-ae54-230639bb375b": "2026-12-05",
+"f9bb73a3-62fc-44b6-a477-ce159ec00b16": "2026-12-06",
 "fa0f84f4-58c1-42d5-829c-e82d2360d537": "2026-12-05",
 "fa5743b2-146b-440c-b1fe-6ba5f658a7bc": "2026-12-05",
 "fa78ccaf-45b6-494a-84fe-8f205cfcaca8": "2026-12-05",
@@ -1501,39 +1506,10 @@
 },
 "health": {},
 "last_run": {
-"Job-Room (URC)": 1796517944,
-"jobs.ch": 1796517973,
-"TuttoJob": 1796518043
+"Job-Room (URC)": 1796519747,
+"jobs.ch": 1796519770,
+"TuttoJob": 1796519821
 },
-"pending": [
-{
-"title": "OPERAIA VISUAL/PACKAGING - CONTRATTO A TEMPO PARZIALE",
-"company": "Sabrina Zanetti",
-"location": "Lugano, Ticino",
-"url": "https://www.tuttojob.ch/job/tp3u7p-10up/operaia-visualpackaging-contratto-a-tempo-parziale",
-"why": "tempo parziale, percentuale non indicata (operaia) - TuttoJob"
-},
-{
-"title": "AIUTO CUOCO/PIZZAIOLO",
-"company": "Work & Work SA",
-"location": "Tutti i distretti, Ticino",
-"url": "https://www.tuttojob.ch/job/tlriko-yvd/aiuto-cuocopizzaiolo",
-"why": "tempo parziale, percentuale non indicata (aiuto cuoc*) - TuttoJob"
-},
-{
-"title": "OPERAIA OROLOGIERA – SPECIALIZZATA IN INCASSATURA",
-"company": "Eccoti SA",
-"location": "Lugano, Ticino",
-"url": "https://www.tuttojob.ch/job/tph3av-1110/operaia-orologiera-specializzata-in-incassatura",
-"why": "tempo parziale, percentuale non indicata (operaia) - TuttoJob"
-},
-{
-"title": "OPERAIA DI OROLOGERIA -LUGANO-",
-"company": "Work & Work SA",
-"location": "Tutti i distretti, Ticino",
-"url": "https://www.tuttojob.ch/job/tn9j0a-ztc/operaia-di-orologeria-lugano-",
-"why": "tempo parziale, percentuale non indicata (operaia) - TuttoJob"
-}
-],
-"last_digest": 1796516425
+"pending": [],
+"last_digest": 1796519960
 }
