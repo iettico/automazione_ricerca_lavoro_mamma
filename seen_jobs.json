@@ -933,6 +933,8 @@
 },
 "TuttoJob": {
 "tcd0lg-w7c": "2026-12-05",
+"tlriko-yvd": "2026-12-06",
+"tn9j0a-ztc": "2026-12-06",
 "to8po5-10bs": "2026-12-05",
 "to8po5-10bv": "2026-12-05",
 "to8po6-10c1": "2026-12-05",
@@ -940,7 +942,12 @@
 "top2k4-10m4": "2026-12-05",
 "totgw4-10pj": "2026-12-05",
 "totgw4-10pk": "2026-12-05",
+"tp2f4b-10sd": "2026-12-06",
 "tp2hwz-10ss": "2026-12-05",
+"tp3u7p-10up": "2026-12-06",
+"tp5k3f-10w2": "2026-12-06",
+"tpczpe-10wz": "2026-12-06",
+"tpd0eq-10xh": "2026-12-06",
 "tpd67q-10xj": "2026-12-05",
 "tpdkda-10yz": "2026-12-05",
 "tpgrth-10zp": "2026-12-05",
@@ -948,6 +955,7 @@
 "tpgxde-10zv": "2026-12-05",
 "tpgxde-10zw": "2026-12-05",
 "tpgxdg-110i": "2026-12-05",
+"tph3av-1110": "2026-12-06",
 "tpj358-112l": "2026-12-06",
 "tpj358-112m": "2026-12-05",
 "tpj358-112n": "2026-12-05",
@@ -957,6 +965,7 @@
 "tpj359-112v": "2026-12-05",
 "tpj359-112w": "2026-12-05",
 "tpj359-112x": "2026-12-05",
+"tpj359-112y": "2026-12-06",
 "tpj359-112z": "2026-12-05",
 "tpj359-1130": "2026-12-05",
 "tpj359-1131": "2026-12-05",
@@ -983,6 +992,7 @@
 "5786bee4-fc1a-4532-a2cd-79bc052454c8": "2026-12-05",
 "5bb69af9-39a6-4b23-8308-7bda4bdad82a": "2026-12-05",
 "64f466b8-56ff-4e9d-b133-668ec30371a5": "2026-12-06",
+"689f9ade-6226-4ba7-8be5-a2ed7efc0a4e": "2026-12-06",
 "6f6e78be-2355-43a5-9b91-1494374ac041": "2026-12-05",
 "7044dfa9-a806-4073-9376-b3fd9b665bda": "2026-12-05",
 "8192315f-b073-43ad-b71a-2ab60cc89c1b": "2026-12-05",
@@ -992,8 +1002,10 @@
 "b85c4cf9-9933-4d56-9dc6-badafd37785a": "2026-12-05",
 "bbb037ed-b12c-457e-b8b1-414de5a7fabc": "2026-12-05",
 "bd45552f-fa0e-4843-9b63-7c7e62b8d83c": "2026-12-06",
+"bdc253c6-e04c-4e61-b674-1b4dd7531af4": "2026-12-06",
 "cbf10b37-87e4-475b-a724-553c7d81b7d6": "2026-12-05",
 "da701bcc-38e0-49a1-8ba5-55a3d605fc0f": "2026-12-06",
+"dd54fc6d-0710-4ff2-b09e-7804a3325f55": "2026-12-06",
 "eb3d39b8-6447-4fe7-8b11-d3279f344eae": "2026-12-06"
 }
 },
@@ -1080,6 +1092,13 @@
 "minusio"
 ]
 ],
+"eccoti|operaiaorologieraspecializzatainincassatura": [
+"TuttoJob",
+"2026-12-06",
+[
+"lugano"
+]
+],
 "ecsaenergy|ausiliariodiservizioristorante": [
 "Job-Room (URC)",
 "2026-12-06",
@@ -1111,12 +1130,25 @@
 "riabilitazione"
 ]
 ],
+"eoc|collaboratoretricedelleconomiadomesticaaoreausschreibung": [
+"jobs.ch",
+"2026-12-06",
+[
+"mendrisio"
+]
+],
 "eoc|collaboratoretricedelleconomiadomesticaausschreibung": [
 "jobs.ch",
 "2026-12-06",
 [
+"faido",
 "novaggio"
 ]
+],
+"eoc|collaboratriceoredelleconomiadomesticaaore": [
+"jobs.ch",
+"2026-12-06",
+[]
 ],
 "eoc|impiegataoeconomiadomestica": [
 "jobs.ch",
@@ -1366,6 +1398,13 @@
 "lugano"
 ]
 ],
+"sabrinazanetti|operaiavisualpackagingcontrattoatempoparziale": [
+"TuttoJob",
+"2026-12-06",
+[
+"lugano"
+]
+],
 "smartgorlaservices|ausiliaridipuliziaperlaregionebellinzonese": [
 "Carriera.ch",
 "2026-12-05",
@@ -1442,14 +1481,59 @@
 [
 "mendrisiotto"
 ]
+],
+"workwork|aiutocuocopizzaiolo": [
+"TuttoJob",
+"2026-12-06",
+[
+"distretti",
+"tutti"
+]
+],
+"workwork|operaiadiorologerialugano": [
+"TuttoJob",
+"2026-12-06",
+[
+"distretti",
+"tutti"
+]
 ]
 },
 "health": {},
 "last_run": {
-"Job-Room (URC)": 1796516145,
-"jobs.ch": 1796516186,
-"TuttoJob": 1796516284
+"Job-Room (URC)": 1796517944,
+"jobs.ch": 1796517973,
+"TuttoJob": 1796518043
 },
-"pending": [],
+"pending": [
+{
+"title": "OPERAIA VISUAL/PACKAGING - CONTRATTO A TEMPO PARZIALE",
+"company": "Sabrina Zanetti",
+"location": "Lugano, Ticino",
+"url": "https://www.tuttojob.ch/job/tp3u7p-10up/operaia-visualpackaging-contratto-a-tempo-parziale",
+"why": "tempo parziale, percentuale non indicata (operaia) - TuttoJob"
+},
+{
+"title": "AIUTO CUOCO/PIZZAIOLO",
+"company": "Work & Work SA",
+"location": "Tutti i distretti, Ticino",
+"url": "https://www.tuttojob.ch/job/tlriko-yvd/aiuto-cuocopizzaiolo",
+"why": "tempo parziale, percentuale non indicata (aiuto cuoc*) - TuttoJob"
+},
+{
+"title": "OPERAIA OROLOGIERA – SPECIALIZZATA IN INCASSATURA",
+"company": "Eccoti SA",
+"location": "Lugano, Ticino",
+"url": "https://www.tuttojob.ch/job/tph3av-1110/operaia-orologiera-specializzata-in-incassatura",
+"why": "tempo parziale, percentuale non indicata (operaia) - TuttoJob"
+},
+{
+"title": "OPERAIA DI OROLOGERIA -LUGANO-",
+"company": "Work & Work SA",
+"location": "Tutti i distretti, Ticino",
+"url": "https://www.tuttojob.ch/job/tn9j0a-ztc/operaia-di-orologeria-lugano-",
+"why": "tempo parziale, percentuale non indicata (operaia) - TuttoJob"
+}
+],
 "last_digest": 1796516425
 }
