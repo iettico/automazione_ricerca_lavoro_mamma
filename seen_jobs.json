@@ -977,6 +977,7 @@
 },
 "TuttoJob": {
 "tcd0lg-w7c": "2026-12-05",
+"tgd621-xfz": "2026-12-07",
 "tlriko-yvd": "2026-12-06",
 "tn9j0a-ztc": "2026-12-06",
 "to8po5-10bs": "2026-12-05",
@@ -1579,9 +1580,9 @@
 },
 "health": {},
 "last_run": {
-"Job-Room (URC)": 1796654745,
-"jobs.ch": 1796654777,
-"TuttoJob": 1796654825
+"Job-Room (URC)": 1796656545,
+"jobs.ch": 1796656572,
+"TuttoJob": 1796656624
 },
 "pending": [],
 "last_digest": 1796519960
