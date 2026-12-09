@@ -296,6 +296,7 @@
 "3374846b-6b37-4038-b6cc-e75cdbe28329": "2026-12-05",
 "338431e2-2d7e-4783-a29a-1efc0091bec5": "2026-12-05",
 "33a9598f-e98e-40d4-a031-467fc22310d7": "2026-12-05",
+"33ce1d09-2f49-4f7b-8e57-5dbe0d807b78": "2026-12-09",
 "342e81c9-bbd9-4b1c-99ca-b5f7da9baf18": "2026-12-05",
 "34e8bc25-eb74-4e0d-b6f1-adda50baddb8": "2026-12-05",
 "35cd2afc-c68a-4381-9da7-1fe1645fa5df": "2026-12-05",
@@ -1698,11 +1699,16 @@
 ]
 ]
 },
-"health": {},
+"health": {
+"Concorsi Cantone Ticino": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"Job-Room (URC)": 1796828488,
-"jobs.ch": 1796828510,
-"TuttoJob": 1796828555
+"Job-Room (URC)": 1796830267,
+"jobs.ch": 1796830300,
+"TuttoJob": 1796830347
 },
 "pending": [],
 "last_digest": 1796821552
