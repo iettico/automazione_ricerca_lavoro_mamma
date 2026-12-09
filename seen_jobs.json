@@ -1123,6 +1123,7 @@
 "5176d607-8b88-4a26-a672-9254d9016330": "2026-12-06",
 "52041c94-0b84-4455-9fdf-880b46353cd9": "2026-12-05",
 "5786bee4-fc1a-4532-a2cd-79bc052454c8": "2026-12-05",
+"5b06c2d0-62cc-4cc0-b71c-9781b27b9fec": "2026-12-09",
 "5bb69af9-39a6-4b23-8308-7bda4bdad82a": "2026-12-05",
 "64f466b8-56ff-4e9d-b133-668ec30371a5": "2026-12-06",
 "689f9ade-6226-4ba7-8be5-a2ed7efc0a4e": "2026-12-06",
@@ -1609,6 +1610,13 @@
 "olivone"
 ]
 ],
+"tschuggencollection|chefderangrestaurantmarinainsaisonanstellungmwd": [
+"jobs.ch",
+"2026-12-09",
+[
+"locarno"
+]
+],
 "tschuggencollection|commisderangmwd": [
 "Job-Room (URC)",
 "2026-12-05",
@@ -1656,10 +1664,10 @@
 },
 "health": {},
 "last_run": {
-"Job-Room (URC)": 1796806879,
-"jobs.ch": 1796806916,
-"TuttoJob": 1796806963
+"Job-Room (URC)": 1796808665,
+"jobs.ch": 1796808694,
+"TuttoJob": 1796808744
 },
 "pending": [],
-"last_digest": 1796691889
+"last_digest": 1796808884
 }
