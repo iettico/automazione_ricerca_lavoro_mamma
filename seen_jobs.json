@@ -1773,11 +1773,16 @@
 ]
 ]
 },
-"health": {},
+"health": {
+"jobs.ch": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"Job-Room (URC)": 1796935552,
-"jobs.ch": 1796935577,
-"TuttoJob": 1796935625
+"Job-Room (URC)": 1796937354,
+"jobs.ch": 1796937378,
+"TuttoJob": 1796937418
 },
 "pending": [],
 "last_digest": 1796821552
