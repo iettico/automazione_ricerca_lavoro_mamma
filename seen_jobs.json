@@ -1260,7 +1260,29 @@
 "tpu74m-1159": "2026-12-10",
 "tpvl44-115a": "2026-12-11",
 "tpvlgw-115b": "2026-12-11",
-"tpvth8-115c": "2026-12-11"
+"tpvth8-115c": "2026-12-11",
+"tpvtya-115d": "2026-12-11",
+"tpvuyg-115e": "2026-12-11",
+"tpvuyz-115f": "2026-12-11",
+"tpvuzn-115g": "2026-12-11",
+"tpvv07-115h": "2026-12-11",
+"tpvv4f-115j": "2026-12-11",
+"tpvv6q-115k": "2026-12-11",
+"tpvv78-115l": "2026-12-11",
+"tpvv81-115m": "2026-12-11",
+"tpvv8p-115n": "2026-12-11",
+"tpvv9f-115o": "2026-12-11",
+"tpvva3-115p": "2026-12-11",
+"tpvvbw-115r": "2026-12-11",
+"tpvvcl-115s": "2026-12-11",
+"tpvvdi-115t": "2026-12-11",
+"tpvvf2-115u": "2026-12-11",
+"tpvvfy-115v": "2026-12-11",
+"tpvvhk-115x": "2026-12-11",
+"tpvvi7-115y": "2026-12-11",
+"tpvviu-115z": "2026-12-11",
+"tpvvjq-1160": "2026-12-11",
+"tpvvkr-1161": "2026-12-11"
 },
 "jobs.ch": {
 "0caf852c-b91f-4c69-a627-f29820aef860": "2026-12-05",
@@ -1383,9 +1405,16 @@
 "minusio"
 ]
 ],
+"eccoti|addettoallepulizie": [
+"TuttoJob",
+"2026-12-11",
+[
+"lugano"
+]
+],
 "eccoti|operaiaorologieraspecializzatainincassatura": [
 "TuttoJob",
-"2026-12-09",
+"2026-12-11",
 [
 "lugano"
 ]
@@ -1857,15 +1886,15 @@
 },
 "health": {
 "Concorsi Cantone Ticino": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
-"Job-Room (URC)": 1796994956,
-"jobs.ch": 1796994985,
-"TuttoJob": 1796995032
+"Job-Room (URC)": 1796996756,
+"jobs.ch": 1796996781,
+"TuttoJob": 1796996827
 },
 "pending": [],
-"last_digest": 1796980801
+"last_digest": 1796997051
 }
