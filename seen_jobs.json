@@ -1034,8 +1034,8 @@
 "6776831": "2026-12-05",
 "6776832": "2026-12-05",
 "6776833": "2026-12-05",
-"6776834": "2026-12-05",
-"6776835": "2026-12-05",
+"6776834": "2026-12-13",
+"6776835": "2026-12-13",
 "6776836": "2026-12-05",
 "6776837": "2026-12-05",
 "6777184": "2026-12-13",
@@ -2025,18 +2025,10 @@
 },
 "health": {},
 "last_run": {
-"Job-Room (URC)": 1797126346,
-"jobs.ch": 1797126370,
-"TuttoJob": 1797126416
+"Job-Room (URC)": 1797128153,
+"jobs.ch": 1797128173,
+"TuttoJob": 1797128217
 },
-"pending": [
-{
-"title": "Commis de Rang Restaurant Marina en emploi saisonnier (h/f/d)",
-"company": "Jobup",
-"location": "Ascona",
-"url": "https://www.job-room.ch/job-search/46190b8b-11b7-4bbf-bec7-561a2aa6a428",
-"why": "francese citato (commis de rang) - Job-Room (URC)"
-}
-],
-"last_digest": 1797124768
+"pending": [],
+"last_digest": 1797128360
 }
