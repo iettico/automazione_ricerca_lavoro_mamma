@@ -381,6 +381,7 @@
 "454ec074-b5d1-463d-a5fc-b8e8d93f504d": "2026-12-05",
 "45bbd6c3-952c-4a9e-9d2d-a087caf21e21": "2026-12-13",
 "45ec7046-8e25-48e0-aee3-3705af4b1f65": "2026-12-13",
+"46190b8b-11b7-4bbf-bec7-561a2aa6a428": "2026-12-13",
 "47d2fb5e-fbe5-4de6-85fd-edd1b31f989d": "2026-12-11",
 "48965632-2373-41b2-b720-72600e791ee6": "2026-12-09",
 "48c365c5-758b-4ebe-a8c2-a196d261bfdd": "2026-12-13",
@@ -528,6 +529,7 @@
 "7224c57e-881e-46fe-90aa-6a510930938d": "2026-12-05",
 "72501606-0c1f-4078-b04b-73f1898bdc15": "2026-12-12",
 "72e70ea9-afb9-49e6-968f-d2d57f532abc": "2026-12-13",
+"7348fdde-e096-48ec-ab2e-0cbbbac58240": "2026-12-13",
 "73cd16a6-32a6-468c-9f26-946dcba3db5b": "2026-12-13",
 "740cc026-9170-4958-8e1c-5c35ee8f6dc9": "2026-12-13",
 "744419ee-b8db-48e0-ba97-1aa6946a8e6c": "2026-12-13",
@@ -604,6 +606,7 @@
 "86a324cc-2975-4842-99ec-3e885dc31197": "2026-12-06",
 "86e17561-6d40-4888-9876-b66cc521eb75": "2026-12-07",
 "8700f049-5cba-4004-9a15-91e9fcc6b7f9": "2026-12-13",
+"87605c00-8d26-4203-ac71-e9ec28100ccf": "2026-12-13",
 "876b42ce-3428-4046-8c34-c7a86d2ecf46": "2026-12-13",
 "876b4e61-5947-4c84-9606-a416cd68ebc4": "2026-12-13",
 "8809db10-ffa0-45ea-b237-abab43961d6b": "2026-12-12",
@@ -825,6 +828,7 @@
 "d1e50f76-0729-4c34-907f-ff2548f51422": "2026-12-13",
 "d1e663a2-d96d-45a1-8b69-f8c33c7667da": "2026-12-05",
 "d275c7ce-f831-4665-83e0-c18fd4a4c1bc": "2026-12-05",
+"d2c18b3c-6336-4c2f-85bd-ad5ef4acf82d": "2026-12-13",
 "d2c1c997-fa9e-4c9a-97f9-b3d21c83efcf": "2026-12-05",
 "d34c32bb-79da-456d-9326-c9b8b94ddaf2": "2026-12-13",
 "d3984178-5b3b-4439-8da6-c02d80aaf1ae": "2026-12-12",
@@ -1717,6 +1721,13 @@
 "locarno"
 ]
 ],
+"jobup|commisderangrestaurantmarinaenemploisaisonnierhfd": [
+"Job-Room (URC)",
+"2026-12-13",
+[
+"ascona"
+]
+],
 "jobup|demichefderangrestaurantmarinaenemploisaisonnierhfd": [
 "Job-Room (URC)",
 "2026-12-13",
@@ -2014,10 +2025,18 @@
 },
 "health": {},
 "last_run": {
-"Job-Room (URC)": 1797124549,
-"jobs.ch": 1797124575,
-"TuttoJob": 1797124629
+"Job-Room (URC)": 1797126346,
+"jobs.ch": 1797126370,
+"TuttoJob": 1797126416
 },
-"pending": [],
+"pending": [
+{
+"title": "Commis de Rang Restaurant Marina en emploi saisonnier (h/f/d)",
+"company": "Jobup",
+"location": "Ascona",
+"url": "https://www.job-room.ch/job-search/46190b8b-11b7-4bbf-bec7-561a2aa6a428",
+"why": "francese citato (commis de rang) - Job-Room (URC)"
+}
+],
 "last_digest": 1797124768
 }
