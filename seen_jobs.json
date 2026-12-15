@@ -283,6 +283,7 @@
 "1c510bcb-6b21-4bab-852f-b0a92884ef41": "2026-12-13",
 "1ccc1ac1-fa33-44dd-b2b3-25198791bff3": "2026-12-05",
 "1d7241d0-2be8-422b-85ce-43490cb5e17b": "2026-12-15",
+"1d74ce6f-028f-4404-8aea-1245ef0fd8ff": "2026-12-15",
 "1d8a0fae-a958-4582-83c9-5c6cb831bce9": "2026-12-13",
 "1daef923-37ed-425a-870f-4caaeabaecdf": "2026-12-05",
 "1e9a9188-e836-457b-afe8-396972f539c4": "2026-12-13",
@@ -2085,16 +2086,11 @@
 ]
 ]
 },
-"health": {
-"jobs.ch": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
-"Job-Room (URC)": 1797322562,
-"jobs.ch": 1797322600,
-"TuttoJob": 1797322603
+"Job-Room (URC)": 1797324349,
+"jobs.ch": 1797324375,
+"TuttoJob": 1797324418
 },
 "pending": [],
 "last_digest": 1797128360
