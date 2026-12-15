@@ -2158,16 +2158,11 @@
 ]
 ]
 },
-"health": {
-"Concorsi Cantone Ticino": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
-"Job-Room (URC)": 1797354950,
-"jobs.ch": 1797354973,
-"TuttoJob": 1797355017
+"Job-Room (URC)": 1797356749,
+"jobs.ch": 1797356771,
+"TuttoJob": 1797356826
 },
 "pending": [],
 "last_digest": 1797346244
