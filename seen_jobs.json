@@ -2209,8 +2209,8 @@
 },
 "health": {
 "EOC (ospedali)": {
-"failures": 7,
-"alerted": false
+"failures": 8,
+"alerted": true
 }
 },
 "last_run": {
