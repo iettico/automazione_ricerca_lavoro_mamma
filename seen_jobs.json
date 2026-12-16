@@ -2209,7 +2209,7 @@
 },
 "health": {
 "EOC (ospedali)": {
-"failures": 5,
+"failures": 6,
 "alerted": false
 }
 },
