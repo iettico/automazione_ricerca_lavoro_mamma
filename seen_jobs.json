@@ -2209,14 +2209,14 @@
 },
 "health": {
 "EOC (ospedali)": {
-"failures": 6,
+"failures": 7,
 "alerted": false
 }
 },
 "last_run": {
-"Job-Room (URC)": 1797390960,
-"jobs.ch": 1797390985,
-"TuttoJob": 1797391031
+"Job-Room (URC)": 1797392753,
+"jobs.ch": 1797392779,
+"TuttoJob": 1797392827
 },
 "pending": [],
 "last_digest": 1797346244
