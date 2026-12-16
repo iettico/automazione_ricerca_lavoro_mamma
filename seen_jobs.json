@@ -751,6 +751,7 @@
 "a00a40eb-230f-4003-b50e-362ecd2238fd": "2026-12-13",
 "a04bf865-c932-4ab7-93d0-3321b6223994": "2026-12-05",
 "a0bd9d98-4663-4251-9547-7c2da901ce6b": "2026-12-13",
+"a0c9d842-ea68-45e4-a6ec-939d90bf3035": "2026-12-16",
 "a0e39719-eb68-40a5-af1b-9fb3d8d1218e": "2026-12-13",
 "a0ed77db-1473-4f6a-bc00-067eff9bad3f": "2026-12-05",
 "a16fc554-266b-4d4b-af1b-f7ffa9d44f70": "2026-12-05",
@@ -2226,16 +2227,12 @@
 "EOC (ospedali)": {
 "failures": 8,
 "alerted": true
-},
-"Concorsi Cantone Ticino": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"Job-Room (URC)": 1797408951,
-"jobs.ch": 1797408974,
-"TuttoJob": 1797409026
+"Job-Room (URC)": 1797410748,
+"jobs.ch": 1797410774,
+"TuttoJob": 1797410820
 },
 "pending": [],
 "last_digest": 1797346244
