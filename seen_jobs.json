@@ -2664,10 +2664,6 @@
 "jobs.ch": {
 "failures": 1,
 "alerted": false
-},
-"Concorsi Cantone Ticino": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
