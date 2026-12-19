@@ -2667,10 +2667,6 @@
 "EOC (ospedali)": {
 "failures": 8,
 "alerted": true
-},
-"Manpower": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
