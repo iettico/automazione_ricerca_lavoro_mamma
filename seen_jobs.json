@@ -2815,14 +2815,14 @@
 "alerted": true
 },
 "Job-Room (URC)": {
-"failures": 2,
+"failures": 3,
 "alerted": false
 }
 },
 "last_run": {
-"Job-Room (URC)": 1797975088,
-"jobs.ch": 1797975097,
-"TuttoJob": 1797975143
+"Job-Room (URC)": 1797976751,
+"jobs.ch": 1797976759,
+"TuttoJob": 1797976801
 },
 "pending": [],
 "last_digest": 1797589196
