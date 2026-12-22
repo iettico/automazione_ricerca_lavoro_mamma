@@ -2813,20 +2813,12 @@
 "EOC (ospedali)": {
 "failures": 8,
 "alerted": true
-},
-"Job-Room (URC)": {
-"failures": 3,
-"alerted": false
-},
-"Concorsi Cantone Ticino": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"Job-Room (URC)": 1797976751,
-"jobs.ch": 1797976759,
-"TuttoJob": 1797976801
+"Job-Room (URC)": 1797978676,
+"jobs.ch": 1797978698,
+"TuttoJob": 1797978745
 },
 "pending": [],
 "last_digest": 1797589196
