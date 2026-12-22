@@ -2813,12 +2813,16 @@
 "EOC (ospedali)": {
 "failures": 8,
 "alerted": true
+},
+"Job-Room (URC)": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"Job-Room (URC)": 1797971472,
-"jobs.ch": 1797971496,
-"TuttoJob": 1797971543
+"Job-Room (URC)": 1797973312,
+"jobs.ch": 1797973351,
+"TuttoJob": 1797973396
 },
 "pending": [],
 "last_digest": 1797589196
