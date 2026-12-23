@@ -2088,7 +2088,9 @@
 "tqhvx9-11gs": "2026-12-23",
 "tqi5wx-11gu": "2026-12-23",
 "tqi8an-11gv": "2026-12-23",
-"tqi8be-11gw": "2026-12-23"
+"tqi8be-11gw": "2026-12-23",
+"tqi8hr-11gx": "2026-12-23",
+"tqi8mq-11gy": "2026-12-23"
 },
 "jobs.ch": {
 "0caf852c-b91f-4c69-a627-f29820aef860": "2026-12-21",
@@ -2908,11 +2910,16 @@
 ]
 ]
 },
-"health": {},
+"health": {
+"jobs.ch": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"Job-Room (URC)": 1798039879,
-"jobs.ch": 1798039902,
-"TuttoJob": 1798039949
+"Job-Room (URC)": 1798041705,
+"jobs.ch": 1798041728,
+"TuttoJob": 1798041732
 },
 "pending": [],
 "last_digest": 1797987882
