@@ -551,6 +551,7 @@
 "3eabacab-7cf9-47b8-9873-69e8d963bcce": "2026-12-21",
 "3eaf7700-d064-40ea-a300-7a55f14396a9": "2026-12-21",
 "3ebd7620-685e-4940-9c56-54dc7904e0fd": "2026-12-17",
+"3edfa7fd-a03e-4df8-89a3-e6c08e0879a8": "2026-12-25",
 "3f58cd90-a6c6-4703-8b14-74e3289cf4dc": "2026-12-16",
 "3f5e3846-dfe9-4a41-84a2-a135669904aa": "2026-12-13",
 "3f6ca1e6-bb65-4f66-ad7f-abde95d022be": "2026-12-11",
@@ -1035,6 +1036,7 @@
 "b4f1ae00-88ea-448a-962b-8d05322cc33b": "2026-12-13",
 "b548f7a2-4fd4-491f-b77f-f8f42ce4a48d": "2026-12-23",
 "b5707586-b580-4b3f-bacb-00670c4cbdbc": "2026-12-24",
+"b575fb42-3d94-4c63-8643-060ca331306b": "2026-12-25",
 "b5950ab3-d293-4383-ba62-18bb48c53709": "2026-12-13",
 "b63fbc10-ca7c-4077-9bc4-683510be9a46": "2026-12-24",
 "b6702008-89ad-456b-a522-00fe89e85d9d": "2026-12-23",
@@ -1250,6 +1252,7 @@
 "e7843134-613e-442a-acd6-42d21cfdc38b": "2026-12-21",
 "e7a4f9a9-5c5e-4133-a24d-3fcbdb6cbcc6": "2026-12-21",
 "e7c8774b-7cd0-45a7-b97b-49deb2b59ba5": "2026-12-21",
+"e7ddaca0-fa83-4e59-b851-9640e23a8bd7": "2026-12-25",
 "e84706fe-8c74-4189-953d-a83f94b63a46": "2026-12-05",
 "e8486666-1275-4e1e-a482-639ee5644062": "2026-12-05",
 "e85da444-164c-43c9-ac32-e1886b304274": "2026-12-13",
@@ -2702,6 +2705,13 @@
 "mendrisio"
 ]
 ],
+"parkhotelbrenscino|aiutocuocoopizzaioloocasseroliere": [
+"Job-Room (URC)",
+"2026-12-25",
+[
+"brissago"
+]
+],
 "parkhotelbrenscino|impiegatodelsettorealberghieroeconomiadomesticaassistentegovernante": [
 "Job-Room (URC)",
 "2026-12-06",
@@ -2991,9 +3001,9 @@
 },
 "health": {},
 "last_run": {
-"Job-Room (URC)": 1798158672,
-"jobs.ch": 1798158695,
-"TuttoJob": 1798158742
+"Job-Room (URC)": 1798160490,
+"jobs.ch": 1798160512,
+"TuttoJob": 1798160554
 },
 "pending": [],
 "last_digest": 1798104904
