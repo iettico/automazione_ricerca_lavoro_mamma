@@ -1356,6 +1356,7 @@
 "f6790c84-fa10-4958-8bbc-4b405853f3c1": "2026-12-21",
 "f6b60408-21c4-419b-8350-c103265de136": "2026-12-13",
 "f6eb9ba3-0cdc-45eb-b096-8bf3913677d2": "2026-12-23",
+"f6f6dd61-7513-4248-a747-c5b8fc2ad5c0": "2026-12-26",
 "f6fdaab5-0152-494a-84be-2d971f4eabff": "2026-12-24",
 "f73f6e1e-a6b7-446a-8190-e06e68618b9e": "2026-12-21",
 "f78e56ed-28f6-4a45-88b3-daad03c8aa46": "2026-12-22",
@@ -2696,6 +2697,13 @@
 "vezia"
 ]
 ],
+"lapulimania|impiegatodipulizia": [
+"Job-Room (URC)",
+"2026-12-26",
+[
+"lugano"
+]
+],
 "locandadellamasseria|ausiliariadiservizioristorante": [
 "Job-Room (URC)",
 "2026-12-05",
@@ -3049,9 +3057,9 @@
 },
 "health": {},
 "last_run": {
-"Job-Room (URC)": 1798245077,
-"jobs.ch": 1798245099,
-"TuttoJob": 1798245147
+"Job-Room (URC)": 1798246889,
+"jobs.ch": 1798246912,
+"TuttoJob": 1798246961
 },
 "pending": [],
 "last_digest": 1798191365
