@@ -3146,7 +3146,12 @@
 ]
 ]
 },
-"health": {},
+"health": {
+"Manpower": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "Job-Room (URC)": 1798507875,
 "jobs.ch": 1798507900,
