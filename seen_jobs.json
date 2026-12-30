@@ -371,6 +371,7 @@
 "088f60bc-20ac-4f06-b54e-7b00e8a24c3c": "2026-12-30",
 "08b90f62-ed16-4e19-b8d5-9d861eb0cae9": "2026-12-21",
 "0941f222-f643-4ea0-86d1-5cdde0a4619d": "2026-12-21",
+"098e613a-8e0b-4a49-9293-60461f39da46": "2026-12-30",
 "09976ea2-a3a2-4431-ae32-59883c6c4345": "2026-12-24",
 "09a619c7-db52-4f1e-9aa3-273145607708": "2026-12-05",
 "09b26d26-80d6-4292-85d9-a8c5b02f6ff4": "2026-12-11",
@@ -2529,6 +2530,13 @@
 "lugano"
 ]
 ],
+"bistrotbarbreggia|barista": [
+"Job-Room (URC)",
+"2026-12-30",
+[
+"balerna"
+]
+],
 "boutiquehotellarocca|camerieraaipiani": [
 "Job-Room (URC)",
 "2026-12-10",
@@ -3319,9 +3327,9 @@
 },
 "health": {},
 "last_run": {
-"Job-Room (URC)": 1798624890,
-"jobs.ch": 1798624912,
-"TuttoJob": 1798624950
+"Job-Room (URC)": 1798626676,
+"jobs.ch": 1798626698,
+"TuttoJob": 1798626744
 },
 "pending": [],
 "last_digest": 1798592730
