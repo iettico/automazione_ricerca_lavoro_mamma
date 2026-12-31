@@ -247,7 +247,10 @@
 "295207": "2026-12-31",
 "295208": "2026-12-31",
 "295209": "2026-12-31",
-"295210": "2026-12-31"
+"295210": "2026-12-31",
+"295211": "2026-12-31",
+"295212": "2026-12-31",
+"295213": "2026-12-31"
 },
 "CdT Lavoro": {
 "2753": "2026-12-05",
@@ -1301,6 +1304,7 @@
 "d1ca5052-d400-4849-bd44-46cc69ee431b": "2026-12-29",
 "d1e50f76-0729-4c34-907f-ff2548f51422": "2026-12-21",
 "d1e663a2-d96d-45a1-8b69-f8c33c7667da": "2026-12-05",
+"d201f0f9-249e-48ab-a6d0-e8ee5b0fba7b": "2026-12-31",
 "d275c7ce-f831-4665-83e0-c18fd4a4c1bc": "2026-12-05",
 "d2c18b3c-6336-4c2f-85bd-ad5ef4acf82d": "2026-12-21",
 "d2c1c997-fa9e-4c9a-97f9-b3d21c83efcf": "2026-12-05",
@@ -2471,7 +2475,11 @@
 "tqv5pc-11lp": "2026-12-30",
 "tqv5pc-11lq": "2026-12-30",
 "tqv5pc-11lr": "2026-12-30",
-"tqv8gn-11ls": "2026-12-30"
+"tqv8gn-11ls": "2026-12-30",
+"tqwipl-11lu": "2026-12-31",
+"tqwix9-11lv": "2026-12-31",
+"tqwj3u-11lw": "2026-12-31",
+"tqwj8p-11lx": "2026-12-31"
 },
 "jobs.ch": {
 "04082156-e908-4115-b78e-bed92a4b14c6": "2026-12-25",
@@ -3102,9 +3110,23 @@
 "lugano"
 ]
 ],
+"parkhotelbrenscino|addettomfdbuffetelavaggio": [
+"Carriera.ch",
+"2026-12-31",
+[
+"brissago"
+]
+],
 "parkhotelbrenscino|aiutocuocoopizzaioloocasseroliere": [
 "Job-Room (URC)",
 "2026-12-25",
+[
+"brissago"
+]
+],
+"parkhotelbrenscino|assistentegovernanteconcompitiamministrativimfd": [
+"Carriera.ch",
+"2026-12-31",
 [
 "brissago"
 ]
@@ -3412,10 +3434,10 @@
 },
 "health": {},
 "last_run": {
-"Job-Room (URC)": 1798705878,
-"jobs.ch": 1798705899,
-"TuttoJob": 1798705944
+"Job-Room (URC)": 1798707686,
+"jobs.ch": 1798707709,
+"TuttoJob": 1798707754
 },
 "pending": [],
-"last_digest": 1798592730
+"last_digest": 1798707917
 }
